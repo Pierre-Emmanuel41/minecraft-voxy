@@ -1,0 +1,11 @@
+name: Minecraft-Voxy
+version: 1.0
+main: fr.pederobien.minecraft.voxy.VoxyMinecraftPlugin
+api-version: '1.21'
+description: A plugin to manage a voxy server
+author: Pierre-Emmanuel41
+
+commands:
+  voxy:
+    description: Command to open a voxy server to link player's audio volume with their relative position.
+    permission: op
