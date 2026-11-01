@@ -94,6 +94,9 @@ public class VoxyMinecraftEventListener implements Listener {
 	}
 
 	private void onPlayerHelmetStateChanged(PlayerHeadStateChangedEvent event) {
+		if (server == null)
+			return;
+
 		Optional<IVoxyPlayer> optional = server.getPlayerByName(event.getPlayer().getName());
 
 		// Player not connected on the voxy server
